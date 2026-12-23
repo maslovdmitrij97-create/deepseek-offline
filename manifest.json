@@ -1,0 +1,8 @@
+{
+  "name": "Вета ИИ",
+  "short_name": "Вета",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#121212"
+}
